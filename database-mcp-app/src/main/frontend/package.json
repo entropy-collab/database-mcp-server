@@ -11,9 +11,9 @@
   "dependencies": {
     "@astryxdesign/core": "0.6.2",
     "@astryxdesign/theme-neutral": "0.6.2",
-    "@stylexjs/stylex": "0.19.1",
-    "react": "19.3.0",
-    "react-dom": "19.3.0"
+    "@stylexjs/stylex": "0.19.2",
+    "react": "19.3.1",
+    "react-dom": "19.3.1"
   },
   "devDependencies": {
     "@vitejs/plugin-react": "6.1.1",
